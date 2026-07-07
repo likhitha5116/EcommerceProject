@@ -1,0 +1,47 @@
+.cart-item {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+.cart-item h2 {
+  color: #333;
+}
+
+.cart-item p {
+  font-size: 16px;
+}
+
+
+.remove-btn {
+  background: crimson;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.remove-btn:hover {
+  background: darkred;
+}
+
+
+.order-btn {
+  background: green;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px;
+  font-size: 16px;
+}
+
+
+.order-btn:hover {
+  background: darkgreen;
+}

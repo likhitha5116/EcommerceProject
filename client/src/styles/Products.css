@@ -1,0 +1,33 @@
+.products-container {
+  padding: 30px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  width: 300px;
+  display: inline-block;
+}
+
+.product-card h2 {
+  color: #333;
+}
+
+.product-card p {
+  margin: 8px 0;
+}
+
+.cart-btn {
+  background: black;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-btn:hover {
+  background: orange;
+}
